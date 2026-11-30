@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.2.0",
-    "generatedAt": "2026-11-23T07:46:24.144698033Z",
+    "version": "1.3.0",
+    "generatedAt": "2026-11-30T06:18:54.212452082Z",
     "templateType": "trip_b",
     "propertyId": "2d6c3597-3afd-4e3a-8483-224fcbc5c36b",
     "homepageId": "01a1af95-b6d2-7133-88bf-84bdb0b22976"
@@ -22,7 +22,7 @@
     "checkin": "15:00",
     "checkout": "11:00",
     "checkInOutInfo": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 19시 00분\n※ 펜션의 원활한 운영을 위해 입/퇴실 시간은 꼭 지켜주세요.\n※ 저녁 19시 이후 입실 시 반드시 펜션으로 사전 연락 부탁드립니다.",
-    "usageGuide": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 19시 00분\n※ 펜션의 원활한 운영을 위해 입/퇴실 시간은 꼭 지켜주세요.\n※ 저녁 19시 이후 입실 시 반드시 펜션으로 사전 연락 부탁드립니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가요금]\n- 결제방법: 후결제(현장결제)\n※ 최대인원 초과입실 불가\n\n[공용바베큐]\n- 이용 장소: 공용 바베큐장\n- 제공 구성: 숯+그릴+집게+가위\n- 이용 요금: 기본세팅 20,000원, 인원추가 1인당 5,000원 (1박기준/현장결제)\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n※ 객실내 생선 및 바베큐 금지합니다.\n※ 개인 숯/그릴 지참은 금지합니다.\n\n[개별바베큐]\n- 이용 장소: 개별 테라스 바베큐 가능(1층객실)\n- 제공 구성: 숯+그릴+집게+가위\n- 이용 요금: 기본세팅 20,000원, 인원추가 1인당 5,000원 (1박기준/현장결제)\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n※ 객실내 생선 및 바베큐 금지합니다.\n※ 개인 숯/그릴 지참은 금지합니다.\n\n[공용수영장]\n- 운영 기간: 26년 9월 30일까지(날씨에따라 변경가능) \n- 온도: 냉수\n- 이용 요금: 무료\n- 이용 시간: 15:00~19:30\n- 이용 복장: 수영복, 래쉬가드, 아쿠아슈즈 필수\n\n[부대시설]\n[GS25 천북남로점]\n- 도보 10분\n- 고기, 야채, 과일 등이 비치된 신선 식품 강화 매장으로 장보기에 용이합니다.\n\n[편의 및 주변 시설]\n- 와이파이 보유\n\n- 보문관광잔지 인근:저희 펜션은 보문관광단지와 매우가까우며, 경주월드,동궁과월지,첨성대등 주요관광지와 가까이 위치하고있어 관광이편리합니다(차량으로 15분 내외거리)\n\n[주차장]\n- 주차장 보유\n\n[픽업]\n- 제공 픽업: 입실만\n- 장소:  GS25 천북남로점 (경주시 천북면 천북남로 495번지)\n- 운영 시간: 15:00~16:00\n- 픽업 가능 정원: 최대 8인",
+    "usageGuide": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 19시 00분\n※ 펜션의 원활한 운영을 위해 입/퇴실 시간은 꼭 지켜주세요.\n※ 저녁 19시 이후 입실 시 반드시 펜션으로 사전 연락 부탁드립니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 20,000원, 아동 1인 20,000원, 유아 1인 20,000원\n(1박기준/현장결제)\n※ 최대인원 초과입실 불가\n\n[개별바베큐]\n- 이용 장소: 개별 테라스 바베큐 가능(1층객실)\n- 제공 구성: 숯+그릴+집게+가위\n- 이용 요금: 기본세팅 20,000원, 인원추가 1인당 5,000원 (1박기준/현장결제)\n- 우천 시: 이용 가능\n- 동계 시: 이용 가능\n※ 객실내 생선 및 바베큐 금지합니다.\n※ 개인 숯/그릴 지참은 금지합니다.\n\n[공용수영장]\n- 운영 기간: 26년 9월 30일까지(날씨에따라 변경가능) \n- 온도: 냉수\n- 이용 요금: 무료\n- 이용 시간: 15:00~19:30\n- 이용 복장: 수영복, 래쉬가드, 아쿠아슈즈 필수\n\n[부대시설]\n[GS25 천북남로점]\n- 도보 10분\n- 고기, 야채, 과일 등이 비치된 신선 식품 강화 매장으로 장보기에 용이합니다.\n\n[편의 및 주변 시설]\n- 와이파이 보유\n\n- 보문관광잔지 인근:저희 펜션은 보문관광단지와 매우가까우며, 경주월드,동궁과월지,첨성대등 주요관광지와 가까이 위치하고있어 관광이편리합니다(차량으로 15분 내외거리)\n\n[주차장]\n- 주차장 보유\n\n[픽업]\n- 제공 픽업: 입실만\n- 장소:  GS25 천북남로점 (경주시 천북면 천북남로 495번지)\n- 운영 시간: 15:00~16:00\n- 픽업 가능 정원: 최대 8인",
     "reservationGuide": "",
     "province": "도/시",
     "city": "시/군/구",
@@ -146,7 +146,7 @@
         "id": "57767543-370d-41c6-ba71-5dabf7383d3d",
         "name": "편의 및 주변 시설",
         "description": "",
-        "usageGuide": "- 와이파이 보유\n\n- 보문관광잔지 인근:저희 펜션은 보문관광단지와 매우가까우며, 경주월드,동궁과월지,첨성대등 주요관광지와 가까이 위치하고있어 관광이편리합니다(차량으로 15분 내외거리)\n- 펜션에서 도보 10분 거리에 [GS25 천북남로점] 위치해있습니다.",
+        "usageGuide": "- 와이파이 보유\n\n- 보문관광잔지 인근:저희 펜션은 보문관광단지와 매우가까우며, 경주월드,동궁과월지,첨성대등 주요관광지와 가까이 위치하고있어 관광이편리합니다(차량으로 15분 내외거리)",
         "displayOrder": 4,
         "images": [
           {
@@ -680,7 +680,7 @@
         {
           "thumbnail": [
             {
-              "id": "01a18b54-3772-78a9-b8a8-3820fa7f7f95",
+              "id": "01a2076d-1d98-722b-a28f-d5aa8b3dd5a2",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2023/07/11/Yysv4Bi2T7Vz.jpg",
               "sortOrder": 1,
               "description": "",
@@ -690,7 +690,7 @@
           ],
           "interior": [
             {
-              "id": "01a18b54-3772-79d9-8922-6642991f4dab",
+              "id": "01a2076d-1d98-7657-9db3-b87cd9cbe8b8",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2023/07/11/CVhLfGlb1sFp.jpg",
               "sortOrder": 2,
               "description": "",
@@ -698,7 +698,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b54-3772-7b28-9c5e-349e13600e1a",
+              "id": "01a2076d-1d98-76b1-ba6f-aa6190192753",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2023/07/11/fFRbB4NQYoTS.jpg",
               "sortOrder": 3,
               "description": "",
@@ -706,7 +706,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b54-3772-7b5b-ad60-88f505ea7bdd",
+              "id": "01a2076d-1d98-7780-83ac-c79dc18329fe",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2023/07/11/81D97mXotvQs.jpg",
               "sortOrder": 4,
               "description": "",
@@ -714,7 +714,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b54-3772-7b9d-98d7-70b479a5dda3",
+              "id": "01a2076d-1d98-7bbd-9f9a-2902030384a3",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2023/07/11/RNAmy9HeUEkg.jpg",
               "sortOrder": 5,
               "description": "",
@@ -722,23 +722,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b54-3772-7be9-b9f6-94c33f75e6c6",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2023/07/11/rzKSu0D8mbyE.jpg",
-              "sortOrder": 6,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a18b54-3772-7c02-8047-1f5e29ceec60",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2023/07/11/xKsTgA5cLqm4.jpg",
-              "sortOrder": 6,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a18b54-3772-7c16-8a6b-e042aee37487",
+              "id": "01a2076d-1d98-7d19-9995-c0171a51b5eb",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2023/07/11/eyvsdM4jGBO2.jpg",
               "sortOrder": 6,
               "description": "",
@@ -746,7 +730,23 @@
               "blockId": null
             },
             {
-              "id": "01a18b54-3772-7cdf-b142-41713056f395",
+              "id": "01a2076d-1d98-7d6e-b528-7d87542ef1d6",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2023/07/11/rzKSu0D8mbyE.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2076d-1d98-7dc5-82ce-cb333d06c692",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2023/07/11/xKsTgA5cLqm4.jpg",
+              "sortOrder": 6,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a2076d-1d98-7ff7-b8b4-9b843c8a795c",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2023/07/11/mdjzcYK6aAGU.jpg",
               "sortOrder": 7,
               "description": "",
@@ -754,7 +754,7 @@
               "blockId": null
             },
             {
-              "id": "01a18b54-3772-7c9f-92b9-39ab5b7d6bdd",
+              "id": "01a2076d-1d98-7e64-94cf-d8818c791c23",
               "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2023/07/11/4mpAZsOlC7Nf.jpg",
               "sortOrder": 7,
               "description": "",
